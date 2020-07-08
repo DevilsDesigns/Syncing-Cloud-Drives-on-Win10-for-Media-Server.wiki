@@ -2,7 +2,7 @@ Welcome to the Syncing-Cloud-Drives-on-Win10-for-Media-Server wiki!
 Google Cloud for Business/Student Accounts
 Install Google Drive Sync for Windows 10
 
-1. [GoogleDriveSyncWindows10](https://www.google.com/intl/en-GB_ALL/drive/download/thankyou/)
+1. [GoogleDriveStreamWindows10](https://dl.google.com/drive-file-stream/GoogleDriveFSSetup.exe)
 Now Once installed and setup
 
 2. If you go to My Computer/This PC on the right hand side of your folders directories. You Should See all your mounted or Physical Drives.
